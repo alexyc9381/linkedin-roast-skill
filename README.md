@@ -34,11 +34,13 @@ Save your profile as a PDF first. On LinkedIn (desktop only): Me, View profile, 
 
 You can also paste your profile text or give it a screenshot.
 
+After the profile roast it asks for your latest resume (say `skip` if you do not want that), then asks up to 10 questions about missing facts before it rewrites anything.
+
 ## What you get
 
 Everything goes into one folder, `linkedin-roast-output/`, in the folder where you ran it:
 
-- `roasts.md`: the five roasts and what all five agree on.
+- `roasts.md`: the five roasts and what all five agree on. If you gave it a resume, the five resume roasts and a table of where it and your profile disagree.
 - `new-profile.md`: the new headline (with two alternates), the new About with the keywords it chose and why, and every experience entry before and after.
 - `banner.png` (and `banner.svg`): a plain banner at LinkedIn's size, 1584 x 396.
 - `headshot-prompt.md`: a prompt to paste into the image tool of your choice, with your own photo attached.
@@ -50,8 +52,10 @@ It ends with a five-line checklist of what to paste into LinkedIn. See `examples
 1. It reads your profile and strips out email, phone and address.
 2. It starts five sub-agents at the same time. Each gets only your profile and one role. None sees the others' answers, so nobody goes easy on you.
 3. It prints the roasts and the problems at least three of the five agree on.
-4. It rewrites the headline (220 characters or fewer), the About (2,600 or fewer) and every experience entry. The bullets follow what Harvard College's Mignone Center for Career Success teaches in its resume guide: start with an action verb, say specifically what you did and end on a result with a number. Harvard does not publish this as a named formula, so the skill describes it as the guide's advice.
-5. It makes the banner with code, and writes the headshot prompt (or uses an image tool if you already have one connected).
+4. If you send a resume, five new sub-agents roast that too, without seeing the profile. Then it lists every mismatch between the two.
+5. It asks up to 10 questions: which version is right, and the numbers your bullets need.
+6. It rewrites the headline (220 characters or fewer), the About (2,600 or fewer) and every experience entry. The bullets follow what Harvard College's Mignone Center for Career Success teaches in its resume guide: start with an action verb, say specifically what you did and end on a result with a number. Harvard does not publish this as a named formula, so the skill describes it as the guide's advice.
+7. It makes the banner with code, and writes the headshot prompt (or uses an image tool if you already have one connected).
 
 ## Honest limits
 
@@ -60,8 +64,8 @@ It ends with a five-line checklist of what to paste into LinkedIn. See `examples
 - It cannot post to LinkedIn for you. You paste everything in yourself.
 - LinkedIn does not publish how it ranks profiles. Keywords make your profile match what recruiters type; they do not promise a rank, interviews or connection requests.
 - Claude cannot make or edit images by itself. The banner is a file made with code. For the headshot you need your own image tool; the skill only uses one that is already connected, and never claims it edited your face unless a tool did.
-- Your profile goes to Claude like anything else you share. Leave out what you would not paste into a chat.
-- One run starts five sub-agents and counts toward your Claude plan's usage.
+- Your profile and resume go to Claude like anything else you share. Leave out what you would not paste into a chat.
+- One run starts five sub-agents (ten with a resume) and counts toward your Claude plan's usage.
 
 ## Sources
 
